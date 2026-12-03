@@ -1,0 +1,8 @@
+.vs/
+_bin/
+_obj/
+build/
+out/
+*.pdb
+*.ilk
+*.db

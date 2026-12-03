@@ -1,0 +1,215 @@
+{
+  "texture": "bird_0.dat",
+  "geometry": {
+    "rowCount": 11,
+    "colCount": 8,
+    "width": 70,
+    "height": 68,
+    "border": 0
+  },
+  "parts": [
+    {
+      "name": "Idle",
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "Running",
+      "frames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "name": "Skidding",
+      "frames": [
+        16
+      ]
+    },
+    {
+      "name": "AttackAir",
+      "frames": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "name": "TakeHit",
+      "frames": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "name": "Roll",
+      "frames": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "name": "Special",
+      "frames": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "name": "Attack1",
+      "frames": [
+        49,
+        50,
+        51,
+        52
+      ]
+    },
+    {
+      "name": "Attack2",
+      "frames": [
+        54,
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "name": "Attack3",
+      "frames": [
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "name": "JumpUp",
+      "frames": [
+        62,
+        63
+      ]
+    },
+    {
+      "name": "JumpTop",
+      "frames": [
+        64
+      ]
+    },
+    {
+      "name": "JumpDown",
+      "frames": [
+        65,
+        66
+      ]
+    },
+    {
+      "name": "Land",
+      "frames": [
+        67,
+        68
+      ]
+    },
+    {
+      "name": "SmashStart",
+      "frames": [
+        69,
+        70
+      ]
+    },
+    {
+      "name": "SmashHold",
+      "frames": [
+        71,
+        72
+      ]
+    },
+    {
+      "name": "SmashRelease",
+      "frames": [
+        73,
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "name": "Introduction",
+      "frames": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ]
+    },
+    {
+      "name": "Attack1End",
+      "frames": [
+        51
+      ]
+    },
+    {
+      "name": "Attack2End",
+      "frames": [
+        89
+      ]
+    },
+    {
+      "name": "StartDefend",
+      "frames": [
+        90,
+        91
+      ]
+    },
+    {
+      "name": "Defend",
+      "frames": [
+        92
+      ]
+    }
+  ]
+}

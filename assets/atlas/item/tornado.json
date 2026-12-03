@@ -1,0 +1,25 @@
+{
+  "texture": "tornado.dat",
+  "geometry": {
+    "rowCount": 1,
+    "colCount": 8,
+    "width": 36,
+    "height": 42,
+    "border": 2
+  },
+  "parts": [
+    {
+      "name": "Tornado",
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}
