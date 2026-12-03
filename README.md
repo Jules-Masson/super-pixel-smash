@@ -1,4 +1,4 @@
-# Super Pixel Smash — Jeu de combat de plateforme 2D en C/C++
+# Super Pixel Smash — Jeu de combat de plateforme 2D en C
 
 Jeu de combat d'arène en 2D (style *Platform Fighter*) jusqu'à **4 joueurs** (humains ou IA), développé en **C/C++** à l'**ESIEA** à partir d'un moteur personnalisé combinant **SDL3**, **Box2D** et une architecture **ECS (EnTT)**.
 
